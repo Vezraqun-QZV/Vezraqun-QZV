@@ -1,0 +1,7 @@
+path,waiting_at_start,resolved_in_operation,remaining,resolved_on_last_scan,release_status
+submission,0,0,0,0,HOLD
+worker,1,1,0,0,HOLD
+submission,16,16,0,0,HOLD
+submission,17,17,0,0,HOLD
+worker,17,17,0,0,HOLD
+worker,33,33,0,0,HOLD
