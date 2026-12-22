@@ -2,6 +2,8 @@
 
 # VEZRAQUN (QZV)
 
+__Copyright © 2026 VEZRAQUN. All rights reserved.__ · [Full notice](#copyright-and-permissions)
+
 **Engineering update 02 · 22 December 2026 · Private testing**
 
 VEZRAQUN is a proof-of-work blockchain in development for payments. QZV is its proposed native currency. A recipient shares **one address** for a payment. The design requires **two different post-quantum signatures** from each owner spending funds. Both signatures must cover the same payment.
@@ -52,3 +54,23 @@ QZV uses a GPU-oriented proof-of-work design. The proposal starts with zero issu
 > **Availability** — This update shares private test results. The public testnet and mainnet have not launched. There is no official public wallet, miner download, token sale or deposit service. Please keep funds and recovery information private.
 
 Project updates appear here, on [BitcoinTalk](https://bitcointalk.org/index.php?topic=5603575.0), [X](https://x.com/VEZRAQUN) and [Reddit](https://www.reddit.com/user/VEZRAQUN/).
+
+## Copyright and permissions
+
+__VEZRAQUN (QZV)__
+
+__Copyright © 2026 VEZRAQUN. All rights reserved.__
+
+The original documentation, technical publications, software, illustrations and other protected materials contained in this repository are subject to applicable intellectual property laws.
+
+Public availability does not constitute an open-source software license or a transfer of intellectual property ownership.
+
+Except as permitted by applicable law, GitHub's Terms of Service or an expressly granted license, unauthorized reproduction, redistribution, modification and commercial exploitation of protected materials are prohibited.
+
+Unauthorized use of the VEZRAQUN identity or branding in a manner that falsely suggests official affiliation, endorsement or authorization is prohibited.
+
+Third-party intellectual property remains subject to the rights and licenses of its respective owners.
+
+For licensing, permissions and intellectual property inquiries:
+
+<support.vezraqun@gmail.com>
