@@ -1,0 +1,9 @@
+run_order,method,blocks_examined,elapsed_ms
+1,single,2050,376.546200
+2,batched,2050,199.603100
+3,batched,2050,187.990600
+4,single,2050,369.591200
+5,single,2050,367.180600
+6,batched,2050,194.336000
+7,batched,2050,192.618800
+8,single,2050,362.353400
